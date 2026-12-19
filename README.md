@@ -1,4 +1,4 @@
-#PDF AI Agent
+# PDF AI Agent
 
 Today, I finished my first project on my journey to becoming a Junior AI Engineer!
 
@@ -26,13 +26,14 @@ PDF AI Agent is an application that allows users to upload a PDF file and ask qu
 
 ## Project Structure:
 
+```text
 PDF-AI-Agent-/
 │
 ├── main.py
 ├── requirements.txt
 ├── .env
 └── README.md
-
+```
 # Setup and Installation:
 
 ## Windows:
@@ -105,7 +106,7 @@ Before running the application:
 ## Important: Never upload your real API key or ".env" file to GitHub.
 
 ## Architecture Diagram:
-
+```
 flowchart TD
     A([Open App]) --> B{PDF uploaded?}
 
@@ -122,7 +123,7 @@ flowchart TD
 
     J -->|Yes| E
     J -->|No| K([End])
-
+```
 ## Future Improvements:
 
 - Save chat history and uploaded content.
