@@ -13,7 +13,7 @@ def main():
         text = ""
         for page in reader.pages:
             text = text + page.extract_text() + '\n'
-        question = stream.text_input('Your question!')
+        question = stream.text_area('Your question!')
                    
         client = Groq()
         responses = client.chat.completions.create(
@@ -22,7 +22,7 @@ def main():
                         {'role': 'system', 'content': '''
                         Put your prompt here.
                         ''' },
-                        {'role': 'user', 'content': f"The user's question: {question} and the PDF content: {text}"}
+                        {'role': 'user', 'content': f"The user's question: {question} and the PDF content: {text[:6000]}"}
 
                     ],
                 )
