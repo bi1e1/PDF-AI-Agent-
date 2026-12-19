@@ -3,7 +3,7 @@
 So today I finished my first project as a Junior AI Engineer! It's an agent that answers people's questions about a PDF they upload. I used the Groq API for this project.
 
 ## Screenshot:
-![PDF Agent Screenshot](/assets/PDFAgent.png)
+![PDF Agent Screenshot](/assets/PDFAgent-BilelK.png)
 ## How it works ?
 1. The user uploads a PDF file.
 2. The system reads and extracts the content.
