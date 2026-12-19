@@ -39,7 +39,7 @@ PDF-AI-Agent-/
 
 ```bash
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/bi1e1/PDF-AI-Agent-.git
 cd PDF-AI-Agent-
 python -m venv venv 
 source venv/Scripts/activate.bat
@@ -53,8 +53,8 @@ streamlit run main.py
 
 ```bash
 sudo apt install git
-git clone YOUR_REPOSITORY_URL
-cd PDF-Agent
+git clone https://github.com/bi1e1/PDF-AI-Agent-.git
+cd PDF-AI-Agent-
 python3 -m venv venv 
 source venv/bin/activate
 pip install -r requirements.txt
