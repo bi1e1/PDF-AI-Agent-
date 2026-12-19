@@ -30,9 +30,24 @@ flowchart TD
     B -->|No| I[Nothing happens]
 ```
 
+## Setup :
+'''
+git clone 
+python -m venv venv 
+source venv/Scripts/activate.bat
+pip install -r requirements.txt
+python main.py
+'''
 
-
-
+## Setup for linux users: 
+'''
+sudo apt install git 
+git clone
+python3 -m venv venv 
+source venv/bin/activate
+pip install -r requirements.txt
+python3 main.py
+'''
 
 
 ## Features :
