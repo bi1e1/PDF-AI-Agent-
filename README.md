@@ -14,9 +14,9 @@ So today I finished my first project as a Junior AI Engineer! It's an agent that
 
 
 
-## Architecture Diagram
+## Architecture Diagram:
 
-
+```mermaid
 flowchart TD
     A[The app opens] --> B{PDF uploaded?}
 
@@ -29,6 +29,8 @@ flowchart TD
 
     H -->|Ask another question| F
     B -->|No| I[Nothing happens]
+```
+
 
 
 
