@@ -31,7 +31,7 @@ flowchart TD
 ```
 
 ## Setup :
-'''mermaid
+'''bash
 git clone 
 python -m venv venv 
 source venv/Scripts/activate.bat
@@ -40,7 +40,7 @@ python main.py
 '''
 
 ## Setup for linux users: 
-'''mermaid
+'''bash
 sudo apt install git 
 git clone
 python3 -m venv venv 
