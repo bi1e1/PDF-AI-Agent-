@@ -1,87 +1,120 @@
-# PDF AI Agent
+PDF AI Agent
 
-So today I finished my first project as a Junior AI Engineer! It's an agent that answers people's questions about a PDF they upload. I used the Groq API for this project.
+Today, I finished my first project on my journey to becoming a Junior AI Engineer!
 
-## Screenshot:
-![PDF Agent Screenshot](/assets/PDFAgent-BilelK.png)
+PDF AI Agent is an application that allows users to upload a PDF file and ask questions about its content. The agent uses the Groq API to generate answers based on the uploaded document.
 
-## How it works ?
+Screenshot
+
+"PDF Agent Screenshot" (assets/PDFAgent-BilelK.png)
+
+How It Works
+
 1. The user uploads a PDF file.
-2. The system reads and extracts the content.
-3. The AI receives the user's prompt along with the extracted PDF content.
-4. It structures the response according to the system prompt instructions.
-5. Finally, it returns the formatted response to the user.
+2. The system extracts the text from the PDF.
+3. The AI agent receives the user's question, the extracted PDF content, and the system prompt.
+4. The agent generates a response based on the system prompt instructions.
+5. The application displays the response to the user.
 
-## Coding Ideas:
+Coding Ideas
 
 - Use Streamlit to build the web interface.
-- Use the "pypdf" library to extract content from PDF files.
-- Use Groq or OpenAI as the AI client.
+- Use the "pypdf" library to extract text from PDF files.
+- Use Groq as the AI client.
 - Use the "python-dotenv" library to automatically load environment variables from the ".env" file.
-- Create a system prompt to guide the AI agent and generate better responses.
+- Create a system prompt to guide the AI agent and generate relevant responses.
 
-## Project Structure
+Project Structure
 
-```text
 PDF-AI-Agent-/
+│
+├── assets/
+│   └── PDFAgent-BilelK.png
 │
 ├── main.py
 ├── requirements.txt
 ├── .env
 └── README.md
-```
 
+Setup and Installation
 
+Windows
 
-# Setup Windows :
-
-## Don't forget to add your Api key And the system prompt
-
-```bash
+1. Clone the repository
 
 git clone https://github.com/bi1e1/PDF-AI-Agent-.git
 cd PDF-AI-Agent-
-python -m venv venv 
-source venv/Scripts/activate.bat
+
+2. Create a virtual environment
+
+python -m venv venv
+
+3. Activate the virtual environment
+
+venv\Scripts\activate
+
+4. Install the dependencies
+
 pip install -r requirements.txt
+
+5. Run the application
+
 streamlit run main.py
-```
 
-# Setup for linux users: 
+Linux
 
-## Don't forget to add your Api Key and the system prompt
+1. Install Git and clone the repository
 
-```bash
 sudo apt install git
 git clone https://github.com/bi1e1/PDF-AI-Agent-.git
 cd PDF-AI-Agent-
-python3 -m venv venv 
+
+2. Create a virtual environment
+
+python3 -m venv venv
+
+3. Activate the virtual environment
+
 source venv/bin/activate
+
+4. Install the dependencies
+
 pip install -r requirements.txt
+
+5. Run the application
+
 streamlit run main.py
-```
 
+Configuration
 
+Before running the application:
 
-## Architecture Diagram:
+- Add your Groq API key to the ".env" file.
+- Make sure the system prompt is configured in the code.
 
-```mermaid
+Important: Never upload your real API key or ".env" file to GitHub.
+
+Architecture Diagram
+
 flowchart TD
-    A[The app opens] --> B{PDF uploaded?}
+    A([Open App]) --> B{PDF uploaded?}
 
-    B -->|Yes| C[Upload success message]
-    C --> D[The system extracts the PDF content]
-    D --> E[The text input field appears]
-    E --> F[The user writes a question]
-    F --> G[The AI agent receives the system prompt, user's question, and PDF content]
-    G --> H[The agent generates the response and displays it]
+    B -->|No| C[Wait for PDF upload]
+    C --> B
 
-    H -->|Ask another question| F
-    B -->|No| I[Nothing happens]
-```
+    B -->|Yes| D[Extract PDF Text]
+    D --> E[Display Question Input]
+    E --> F[User Asks a Question]
+    F --> G[AI Agent]
+    G --> H[Generate Response]
+    H --> I[Display Answer]
+    I --> J{Another Question?}
 
+    J -->|Yes| E
+    J -->|No| K([End])
 
-## Features :
-- Save chats and uploaded content
-- Give the agent memory
-- Keep improving the design
+Future Improvements
+
+- Save chat history and uploaded content.
+- Give the agent memory.
+- Continue improving the user interface and design.
