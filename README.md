@@ -12,7 +12,7 @@ So today I finished my first project as a Junior AI Engineer! It's an agent that
 4. It structures the response according to the system prompt instructions.
 5. Finally, it returns the formatted response to the user.
 
-##Coding Ideas:
+## Coding Ideas:
 
 - Use Streamlit to build the web interface.
 - Use the "pypdf" library to extract content from PDF files.
