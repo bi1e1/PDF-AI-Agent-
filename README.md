@@ -4,7 +4,7 @@ So today I finished my first project as a Junior AI Engineer! It's an agent that
 
 ## Demo:
 [Watch the project demo]
-(/assets/PDFAgent.mp4)
+(../assets/PDFAgent.mp4)
 ## How it works ?
 1. The user uploads a PDF file.
 2. The system reads and extracts the content.
