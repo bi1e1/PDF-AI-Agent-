@@ -3,8 +3,8 @@
 So today I finished my first project as a Junior AI Engineer! It's an agent that answers people's questions about a PDF they upload. I used the Groq API for this project.
 
 ## Demo:
-
-
+[Watch the project demo]
+(url)
 ## How it works ?
 1. The user uploads a PDF file.
 2. The system reads and extracts the content.
@@ -36,7 +36,7 @@ flowchart TD
 
 
 
-## Features that i ant to add it :
+## Features :
 - Save chats and uploaded content
 - Give the agent memory
 - Keep improving the design
