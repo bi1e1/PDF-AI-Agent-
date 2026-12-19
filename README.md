@@ -16,7 +16,7 @@ So today I finished my first project as a Junior AI Engineer! It's an agent that
 
 ## Architecture Diagram
 
-```mermaid
+```
 flowchart TD
     A[The app opens] --> B{PDF uploaded?}
 
