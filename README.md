@@ -106,7 +106,7 @@ Before running the application:
 ## Important: Never upload your real API key or ".env" file to GitHub.
 
 ## Architecture Diagram:
-```merdiam
+```mermaid
 flowchart TD
     A([Open App]) --> B{PDF uploaded?}
 
