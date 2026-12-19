@@ -1,4 +1,4 @@
-import streamlit as stream # Also, Tikenter works
+import streamlit as stream # Also, Tkenter works
 from groq import Groq # Also, OpenAI works
 from pypdf import PdfReader
 from dotenv import load_dotenv
