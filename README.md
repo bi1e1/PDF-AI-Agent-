@@ -12,11 +12,13 @@ So today I finished my first project as a Junior AI Engineer! It's an agent that
 4. It structures the response according to the system prompt instructions.
 5. Finally, it returns the formatted response to the user.
 
+
+
 ## Architecture Diagram
-'''mermaid
+
+```mermaid
 flowchart TD
     A[The app opens] --> B{PDF uploaded?}
-
 
     B -->|Yes| C[Upload success message]
     C --> D[The system extracts the PDF content]
@@ -25,10 +27,12 @@ flowchart TD
     F --> G[The AI agent receives the system prompt, user's question, and PDF content]
     G --> H[The agent generates the response and displays it]
 
-
     H -->|Ask another question| F
     B -->|No| I[Nothing happens]
-'''
+```
+
+
+
 
 
 ## Features that i ant to add it :
