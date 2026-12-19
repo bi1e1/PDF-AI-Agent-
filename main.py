@@ -13,10 +13,10 @@ def main():
         text = ""
         for page in reader.pages:
             text = text + page.extract_text() + '\n'
-            data = stream.text_input('Your question!')
-            if data:        
-                client = Groq()
-                responses = client.chat.completions.create(
+        question = stream.text_input('Your question!')
+                   
+        client = Groq()
+        responses = client.chat.completions.create(
                     model = "openai/gpt-oss-120b", # Other models also work
                     messages = [
                         {'role': 'system', 'content': '''
@@ -26,7 +26,7 @@ def main():
 
                     ],
                 )
-                stream.text_area(responses.choices[0].message.content)
+          stream.write(responses.choices[0].message.content)
 
 
 
